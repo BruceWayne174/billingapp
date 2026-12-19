@@ -1,0 +1,1 @@
+Built with love for  my mom, Sara Johnson. Buy me a coffee if you want to use this and love my simple app. it is a trail pack. ping me if you want to use it on yearly basis, just 1 dollar for an year of amazon code.
